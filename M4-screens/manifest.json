@@ -1,0 +1,28 @@
+{
+  "baseline_css_sha256": "0fff8fc450ba3f3f611b269646ccb9758b8bf31bdef75327d6c81dd2d82edef7",
+  "final_css_sha256": "0d43f9d9741e252a18de15eaa5bb31588129ff7c5b13fca95d43002764247d88",
+  "screenshots": {
+    "after-contact-1440.png": "b96f18c71e9f67442ae529cad09beffacafefa4c840a185f3d954d64032c8479",
+    "before-home-768.png": "f26426b35bfa6c6a47bd187377c28b0267d40fee004083bfc907f94ab2a05370",
+    "after-home-768.png": "ef600e31ee9d723fc63eb463d22365cf1bf27ff5ac6b49d17f833e2452189b17",
+    "before-contact-320.png": "f89b321eafc118ba76b33e3c8f9373a97161ab2d365ff77a5f8c46a62f7f909d",
+    "after-about-1440.png": "7c1d3041a067fea5d7bc35b23dd8ee12d70bef50a5a23c774693e80e52304f97",
+    "before-home-320.png": "9c60db0e6255247514fff22cd9e37c40d0192481a4120e18fb22fe12ee2ce646",
+    "after-home-320.png": "6191d42cf74e2fa8d21545cad63bfb77711f7d4417516fb35b03360fad27c556",
+    "before-gallery-768.png": "42b7b4c1b96100f08237d048f6a2fee2afe8c62022a87930f36a4c292e08acc0",
+    "after-gallery-1440.png": "846f4acf45e10c689e0d0f565daefedb35f093af7fe1bdd50d763f208b8b89a3",
+    "before-gallery-1440.png": "ce3c01879461bd66cc51418423879fe4c3fe49b35a953876ff260a65d4268971",
+    "after-index-964.png": "30c0d4c3b3f1421c6252ac24cd69b31490af787ef6416e43ef8a66b6f3ea1289",
+    "before-home-1440.png": "c4dfc4c730546d8c2638999a443265b179cc9440e0c28b5c2c3cb8e1ae3797be",
+    "after-gallery-768.png": "038cdcb23a83ee716c38383d88f288fe9b89bf6e4243d6c0b48a18b85e7fda3e",
+    "before-nav-focus-1440.png": "b1710546ea7271232d9832afa2e7e1e3e3e08709b1cbcc357fc088c348bb2ffa",
+    "after-index-960.png": "d4f49835d0dbf4bd2963824a5c22b62b6a760ca259c09313c9d620b046b0a119",
+    "after-gallery-640.png": "c14beaeb1448d9ca4b9dbdf04844ca105086430161516f0d28ce48720ab6a27c",
+    "before-contact-focus-1440.png": "ea1f0e842440d2d9d375a3cd856084178097d9f0b04278615635c7c6f9138bb7",
+    "after-about-724.png": "a7e19b06fff3aadc884cdb1d6d89c7f67645409bb159e7a65cedebb7cd42e561",
+    "after-contact-320.png": "f182fb15d2a18cc676dc2d39d4e7f1d86538c3510aa3c08e0b8b61d10083c733",
+    "after-about-720.png": "11c11869655cdd8cdecf2051b82a966611650437bddc6d7871ccc0642d7a4eaf",
+    "before-contact-1440.png": "5e05340564b37448c64eafa2e464ccd9a1ecc3fcf54b21f6401c8ab2184918f9",
+    "after-home-1440.png": "678d26994aa1977e0b48cc8bf9af1ef62e9533921ad37bd02944ac4df947679f"
+  }
+}
